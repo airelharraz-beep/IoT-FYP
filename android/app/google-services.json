@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "494338762084",
+    "firebase_url": "https://accidenttrackerapp-9d379-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "accidenttrackerapp-9d379",
+    "storage_bucket": "accidenttrackerapp-9d379.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:494338762084:android:6f14394851dcc428a5c671",
+        "android_client_info": {
+          "package_name": "com.example.safetrack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2_xGBE4vN1yXwXfbrOOa5NNUrPDQhPsE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,56 @@
+name: safetrack
+description: "SafeTrack accident tracking app."
+publish_to: 'none'
+version: 1.0.1+2
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Local database
+  sqflite: ^2.3.0
+  path: ^1.8.3
+
+  # Location + sensors
+  geolocator: ^11.0.0
+  sensors_plus: ^4.0.2
+
+  # Firebase
+  firebase_core: ^2.27.0
+  firebase_database: ^10.4.9
+
+  # Storage
+  shared_preferences: ^2.2.3
+
+  # SMS (maintained replacement for telephony)
+  another_telephony: ^0.4.0
+
+  # Auto-call on accident
+  flutter_phone_direct_caller: ^2.1.1
+
+  # Utilities
+  intl: ^0.19.0
+  permission_handler: ^11.3.1
+  url_launcher: ^6.2.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.1
+
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/icon.png"
+  min_sdk_android: 23
+  # Adaptive icon (Android 8+): purple background + same art as foreground
+  adaptive_icon_background: "#4A31D4"
+  adaptive_icon_foreground: "assets/icon/icon.png"
